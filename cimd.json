@@ -1,10 +1,17 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/liumingwen888-hub/cimd-probe@main/cimd.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/liumingwen888-hub/cimd-probe/cimd.json",
   "client_name": "dsh-audit-cimd-probe",
   "client_uri": "https://example.com/",
-  "redirect_uris": ["https://example.com/cb"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "scope": "mcp"
 }
